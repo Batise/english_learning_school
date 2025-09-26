@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profesores - Hello English</title>
+    <meta name="description" content="Conoce a nuestros profesores nativos de inglés. Equipo experimentado y certificado para ayudarte a alcanzar tus objetivos.">
+    <meta name="keywords" content="profesores inglés, profesores nativos, enseñanza inglés, equipo Hello English">
+    <meta name="author" content="Hello English">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Fredoka+One:wght@400&display=swap" rel="stylesheet">
+    <style>
+        .playful-brand {
+            font-family: 'Fredoka One', cursive;
+        }
+        .cta-button {
+            background: #3b82f6;
+            transition: all 0.3s ease;
+        }
+        .cta-button:hover {
+            background: #2563eb;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 rounded-lg flex items-center justify-center bg-blue-600">
+                        <span class="text-white font-bold text-lg">SG</span>
+                    </div>
+                    <a href="index.html" class="text-xl playful-brand text-blue-600">HELLO ENGLISH</a>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-gray-900">Inicio</a>
+                    <a href="index.html#courses" class="text-gray-600 hover:text-gray-900">Cursos</a>
+                    <a href="index.html#pricing" class="text-gray-600 hover:text-gray-900">Precios</a>
+                    <a href="teachers.html" class="text-blue-600 font-semibold">Profesores</a>
+                    <a href="blog.html" class="text-gray-600 hover:text-gray-900">Blog</a>
+                    <a href="index.html#contact" class="text-gray-600 hover:text-gray-900">Contacto</a>
+                </div>
+                <button class="md:hidden text-gray-600" onclick="toggleMobileMenu()">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden bg-white border-t border-gray-200 hidden">
+            <div class="px-4 py-2 space-y-2">
+                <a href="index.html" class="block py-2 text-gray-600 hover:text-gray-900">Inicio</a>
+                <a href="index.html#courses" class="block py-2 text-gray-600 hover:text-gray-900">Cursos</a>
+                <a href="index.html#pricing" class="block py-2 text-gray-600 hover:text-gray-900">Precios</a>
+                <a href="teachers.html" class="block py-2 text-blue-600 font-semibold">Profesores</a>
+                <a href="blog.html" class="block py-2 text-gray-600 hover:text-gray-900">Blog</a>
+                <a href="index.html#contact" class="block py-2 text-gray-600 hover:text-gray-900">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-br from-blue-50 to-indigo-100 py-16">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h1 class="text-4xl sm:text-5xl font-bold text-gray-900 mb-6">
+                    Nuestros <span class="text-blue-600">Profesores</span>
+                </h1>
+                <p class="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
+                    Conoce al equipo de profesores nativos que te ayudarán a alcanzar tus objetivos de inglés. 
+                    Profesionales experimentados y apasionados por la enseñanza.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lead Instructor Profile -->
+    <section class="py-16">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-lg shadow-lg p-8">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=500&h=400&fit=crop" 
+                             alt="Entorno de aprendizaje de inglés" 
+                             class="w-full h-80 object-cover rounded-lg">
+                    </div>
+                    <div>
+                        <h2 class="text-3xl font-bold text-gray-900 mb-4">Director de Hello English</h2>
+                        <h3 class="text-xl text-blue-600 mb-4">Sebastian Gabriel</h3>
+                        <div class="space-y-4 mb-6">
+                            <div class="flex items-center">
+                                <span class="text-green-500 mr-2">✓</span>
+                                <span class="text-gray-700">Experiencia en Organización Educativa</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="text-green-500 mr-2">✓</span>
+                                <span class="text-gray-700">Muchos Estudiantes Ayudados</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="text-green-500 mr-2">✓</span>
+                                <span class="text-gray-700">Hablante Nativo</span>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 mb-6">
+                            Como Fundador y Director de Hello English, me especializo en organizar clases y coordinar 
+                            sesiones de prueba. Mi enfoque está en crear un ambiente de aprendizaje efectivo y 
+                            conectarte con los mejores profesores nativos para tu nivel y necesidades.
+                        </p>
+                        <a href="index.html#contact" class="cta-button px-6 py-3 rounded-lg font-semibold text-white">
+                            Organizar Tu Clase de Prueba
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Teaching Team -->
+    <section class="bg-gray-50 py-16">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Nuestro Equipo de Enseñanza</h2>
+                <p class="text-xl text-gray-600">El Profesor Correcto para Cada Clase</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Teacher 1 -->
+                <div class="bg-white rounded-lg shadow-lg p-6 text-center">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=300&h=300&fit=crop" 
+                         alt="Aprendizaje de conversación en inglés" 
+                         class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Especialista en Conversación</h3>
+                    <p class="text-blue-600 font-semibold mb-3">Profesor Certificado</p>
+                    <p class="text-gray-600 mb-4">
+                        Especializado en mejorar tu fluidez y confianza en conversaciones. 
+                        Perfecto para estudiantes que quieren practicar speaking.
+                    </p>
+                    <div class="space-y-2 text-sm text-gray-500">
+                        <div>✓ Hablante nativo de EE.UU.</div>
+                        <div>✓ Certificación en enseñanza</div>
+                        <div>✓ Especialista en conversación</div>
+                    </div>
+                </div>
+
+                <!-- Teacher 2 -->
+                <div class="bg-white rounded-lg shadow-lg p-6 text-center">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=300&h=300&fit=crop" 
+                         alt="Entorno de oficina para inglés de negocios" 
+                         class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Experto en Inglés de Negocios</h3>
+                    <p class="text-blue-600 font-semibold mb-3">Profesor Certificado</p>
+                    <p class="text-gray-600 mb-4">
+                        Enfocado en inglés profesional y de negocios. Ideal para profesionales 
+                        que necesitan inglés para el trabajo.
+                    </p>
+                    <div class="space-y-2 text-sm text-gray-500">
+                        <div>✓ Hablante nativo de Reino Unido</div>
+                        <div>✓ Experiencia en negocios</div>
+                        <div>✓ Especialista en inglés profesional</div>
+                    </div>
+                </div>
+
+                <!-- Teacher 3 -->
+                <div class="bg-white rounded-lg shadow-lg p-6 text-center">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=300&h=300&fit=crop" 
+                         alt="Aprendizaje de inglés para niños" 
+                         class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Especialista en Niños y Adolescentes</h3>
+                    <p class="text-blue-600 font-semibold mb-3">Profesor Certificado</p>
+                    <p class="text-gray-600 mb-4">
+                        Especializado en enseñar inglés a niños y adolescentes. 
+                        Utiliza métodos lúdicos y efectivos.
+                    </p>
+                    <div class="space-y-2 text-sm text-gray-500">
+                        <div>✓ Hablante nativo de Canadá</div>
+                        <div>✓ Certificación en enseñanza infantil</div>
+                        <div>✓ Especialista en métodos lúdicos</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Our Teachers -->
+    <section class="py-16">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">¿Por Qué Elegir Nuestros Profesores?</h2>
+                <p class="text-xl text-gray-600">Lo que nos hace diferentes</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-blue-600 text-2xl">🎓</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">Certificados</h3>
+                    <p class="text-gray-600">Todos nuestros profesores tienen certificaciones reconocidas en enseñanza de inglés</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-blue-600 text-2xl">🌍</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">Nativos</h3>
+                    <p class="text-gray-600">Hablantes nativos de Estados Unidos, Reino Unido y Canadá</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-blue-600 text-2xl">💼</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">Experiencia</h3>
+                    <p class="text-gray-600">Años de experiencia enseñando inglés a hispanohablantes</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-blue-600 text-2xl">❤️</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">Apasionados</h3>
+                    <p class="text-gray-600">Amamos enseñar y ver el progreso de nuestros estudiantes</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Teacher Selection Process -->
+    <section class="bg-gray-50 py-16">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Cómo Seleccionamos a Nuestros Profesores</h2>
+                <p class="text-xl text-gray-600">Proceso riguroso para garantizar la calidad</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-white text-2xl font-bold">1</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">Evaluación Inicial</h3>
+                    <p class="text-gray-600">Verificamos certificaciones, experiencia y competencia en inglés</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-white text-2xl font-bold">2</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">Prueba de Enseñanza</h3>
+                    <p class="text-gray-600">Demostración práctica de habilidades de enseñanza con estudiantes reales</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-white text-2xl font-bold">3</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">Capacitación Continua</h3>
+                    <p class="text-gray-600">Formación constante en nuevas metodologías y tecnologías educativas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold text-gray-900 mb-4">¿Listo para Conocer a Tu Profesor Ideal?</h2>
+            <p class="text-xl text-gray-600 mb-8">Toma nuestra prueba gratuita y te conectaremos con el profesor perfecto para tu nivel y objetivos</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="placement-test.html" class="cta-button px-8 py-4 rounded-lg font-semibold text-white">
+                    Tomar Prueba Gratuita
+                </a>
+                <a href="index.html#contact" class="px-8 py-4 border border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white transition-colors rounded-lg font-semibold">
+                    Reservar Clase de Prueba
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-8 h-8 rounded-lg flex items-center justify-center bg-blue-600">
+                            <span class="text-white font-bold text-lg">SG</span>
+                        </div>
+                        <span class="text-white playful-brand">HELLO ENGLISH</span>
+                    </div>
+                    <p class="text-sm mb-4">Aprende inglés online con profesores nativos. Clases flexibles y efectivas para todos los niveles.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <span class="text-blue-400">📧</span>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <span class="text-blue-400">📱</span>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <span class="text-blue-400">💬</span>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Cursos</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="trial-class.html" class="hover:text-white transition-colors">Clase de Prueba</a></li>
+                        <li><a href="5-class-package.html" class="hover:text-white transition-colors">Paquete 5 Clases</a></li>
+                        <li><a href="10-class-package.html" class="hover:text-white transition-colors">Paquete 10 Clases</a></li>
+                        <li><a href="50-class-package.html" class="hover:text-white transition-colors">Paquete 50 Clases</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Recursos</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="blog.html" class="hover:text-white transition-colors">Blog</a></li>
+                        <li><a href="placement-test.html" class="hover:text-white transition-colors">Prueba de Nivel</a></li>
+                        <li><a href="teachers.html" class="hover:text-white transition-colors">Profesores</a></li>
+                        <li><a href="about.html" class="hover:text-white transition-colors">Acerca de Nosotros</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Legal</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="privacy-policy.html" class="hover:text-white transition-colors">Política de Privacidad</a></li>
+                        <li><a href="terms-conditions.html" class="hover:text-white transition-colors">Términos y Condiciones</a></li>
+                        <li><a href="cancellation-policy.html" class="hover:text-white transition-colors">Política de Cancelación</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center">
+                <p class="text-sm">Copyright &copy; 2025 Hello English. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Consejos para Aprender Inglés | Hello English</title>
+    <meta name="description" content="Consejos, trucos y recursos para aprender inglés efectivamente. Artículos escritos por expertos en enseñanza de inglés.">
+    <meta name="keywords" content="blog inglés, consejos inglés, aprender inglés, recursos inglés, gramática inglés">
+    <meta name="author" content="Hello English">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Fredoka+One:wght@400&display=swap" rel="stylesheet">
+    <style>
+        .playful-brand {
+            font-family: 'Fredoka One', cursive;
+        }
+        .cta-button {
+            background: #3b82f6;
+            transition: all 0.3s ease;
+        }
+        .cta-button:hover {
+            background: #2563eb;
+            transform: translateY(-2px);
+        }
+        .newsletter-popup {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 1000;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+            max-width: 500px;
+            width: 90%;
+            display: none;
+        }
+        .popup-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 999;
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 rounded-lg flex items-center justify-center bg-blue-600">
+                        <span class="text-white font-bold text-lg">SG</span>
+                    </div>
+                    <a href="index.html" class="text-xl playful-brand text-blue-600">HELLO ENGLISH</a>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-gray-900">Inicio</a>
+                    <a href="blog.html" class="text-blue-600 font-semibold">Blog</a>
+                    <a href="index.html#courses" class="text-gray-600 hover:text-gray-900">Cursos</a>
+                    <a href="index.html#pricing" class="text-gray-600 hover:text-gray-900">Precios</a>
+                    <a href="teachers.html" class="text-gray-600 hover:text-gray-900">Profesores</a>
+                    <a href="index.html#contact" class="text-gray-600 hover:text-gray-900">Contacto</a>
+                </div>
+                <button class="md:hidden text-gray-600" onclick="toggleMobileMenu()">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden bg-white border-t border-gray-200 hidden">
+            <div class="px-4 py-2 space-y-2">
+                <a href="index.html" class="block py-2 text-gray-600 hover:text-gray-900">Inicio</a>
+                <a href="blog.html" class="block py-2 text-blue-600 font-semibold">Blog</a>
+                <a href="index.html#courses" class="block py-2 text-gray-600 hover:text-gray-900">Cursos</a>
+                <a href="index.html#pricing" class="block py-2 text-gray-600 hover:text-gray-900">Precios</a>
+                <a href="teachers.html" class="block py-2 text-gray-600 hover:text-gray-900">Profesores</a>
+                <a href="index.html#contact" class="block py-2 text-gray-600 hover:text-gray-900">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-br from-blue-50 to-indigo-100 py-16">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h1 class="text-4xl sm:text-5xl font-bold text-gray-900 mb-6">
+                    Blog de <span class="text-blue-600">Hello English</span>
+                </h1>
+                <p class="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
+                    Consejos, trucos y recursos para aprender inglés de manera efectiva. 
+                    Artículos escritos por nuestros expertos en enseñanza de inglés.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Browse by Category -->
+    <section class="py-16">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Explora por Categoría</h2>
+                <p class="text-xl text-gray-600">Encuentra contenido específico para tu nivel y necesidades</p>
+            </div>
+            <div class="grid md:grid-cols-4 gap-6 mb-12">
+                <a href="blog-post-2.html" class="block text-center p-6 bg-gray-50 rounded-xl hover:bg-blue-50 transition-colors cursor-pointer">
+                    <div class="w-16 h-16 bg-blue-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-white text-2xl">📚</span>
+                    </div>
+                    <h3 class="font-semibold mb-2">Gramática</h3>
+                    <p class="text-sm text-gray-600">Domina las reglas gramaticales y estructuras del inglés</p>
+                </a>
+                
+                <a href="blog-post-1.html" class="block text-center p-6 bg-gray-50 rounded-xl hover:bg-blue-50 transition-colors cursor-pointer">
+                    <div class="w-16 h-16 bg-green-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-white text-2xl">🌍</span>
+                    </div>
+                    <h3 class="font-semibold mb-2">Viajes</h3>
+                    <p class="text-sm text-gray-600">Inglés para viajar y comunicarte en el extranjero</p>
+                </a>
+                
+                <a href="blog-post-3.html" class="block text-center p-6 bg-gray-50 rounded-xl hover:bg-blue-50 transition-colors cursor-pointer">
+                    <div class="w-16 h-16 bg-purple-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-white text-2xl">💡</span>
+                    </div>
+                    <h3 class="font-semibold mb-2">Consejos de Estudio</h3>
+                    <p class="text-sm text-gray-600">Estrategias y técnicas de aprendizaje efectivas</p>
+                </a>
+                
+                <a href="blog-post-4.html" class="block text-center p-6 bg-gray-50 rounded-xl hover:bg-blue-50 transition-colors cursor-pointer">
+                    <div class="w-16 h-16 bg-red-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-white text-2xl">🗣️</span>
+                    </div>
+                    <h3 class="font-semibold mb-2">Conversación</h3>
+                    <p class="text-sm text-gray-600">Práctica de pronunciación y expresión oral</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Articles -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Artículos Recientes</h2>
+                <p class="text-xl text-gray-600">Los últimos consejos y recursos para tu aprendizaje</p>
+            </div>
+            <div class="grid lg:grid-cols-2 gap-8">
+                <!-- Article 1 -->
+                <article class="bg-white rounded-lg shadow-sm overflow-hidden hover:shadow-md transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=600&h=300&fit=crop" 
+                         alt="Frases esenciales en inglés para viajar" 
+                         class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center text-sm text-gray-500 mb-3">
+                            <span>📅 Enero 15, 2025</span>
+                            <span class="mx-2">•</span>
+                            <span>⏱️ 5 min lectura</span>
+                            <span class="mx-2">•</span>
+                            <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded-full text-xs">Viajes</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">
+                            <a href="blog-post-1.html" class="hover:text-blue-600 transition-colors">
+                                10 Frases Esenciales en Inglés para Viajar
+                            </a>
+                        </h3>
+                        <p class="text-gray-600 mb-4">
+                            Domina estas 10 frases esenciales en inglés para viajar. Desde saludos hasta emergencias, 
+                            habla con confianza en tu próximo viaje a países de habla inglesa.
+                        </p>
+                        <a href="blog-post-1.html" class="text-blue-600 font-semibold hover:text-blue-700 transition-colors">
+                            Leer más →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Article 2 -->
+                <article class="bg-white rounded-lg shadow-sm overflow-hidden hover:shadow-md transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=600&h=300&fit=crop" 
+                         alt="Gramática en inglés" 
+                         class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center text-sm text-gray-500 mb-3">
+                            <span>📅 Enero 12, 2025</span>
+                            <span class="mx-2">•</span>
+                            <span>⏱️ 8 min lectura</span>
+                            <span class="mx-2">•</span>
+                            <span class="bg-purple-100 text-purple-800 px-2 py-1 rounded-full text-xs">Gramática</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">
+                            <a href="blog-post-2.html" class="hover:text-blue-600 transition-colors">
+                                Gramática en Inglés: Tiempos Verbales Simplificados
+                            </a>
+                        </h3>
+                        <p class="text-gray-600 mb-4">
+                            Los tiempos verbales en inglés pueden parecer abrumadores, pero siguen patrones claros. 
+                            Entiende estos 12 tiempos principales y transforma tu inglés.
+                        </p>
+                        <a href="blog-post-2.html" class="text-blue-600 font-semibold hover:text-blue-700 transition-colors">
+                            Leer más →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Article 3 -->
+                <article class="bg-white rounded-lg shadow-sm overflow-hidden hover:shadow-md transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=600&h=300&fit=crop" 
+                         alt="Errores comunes al aprender inglés" 
+                         class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center text-sm text-gray-500 mb-3">
+                            <span>📅 Enero 10, 2025</span>
+                            <span class="mx-2">•</span>
+                            <span>⏱️ 6 min lectura</span>
+                            <span class="mx-2">•</span>
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded-full text-xs">Consejos</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">
+                            <a href="blog-post-3.html" class="hover:text-blue-600 transition-colors">
+                                5 Errores Comunes al Aprender Inglés
+                            </a>
+                        </h3>
+                        <p class="text-gray-600 mb-4">
+                            Aprender inglés puede ser desafiante, pero muchos estudiantes cometen los mismos errores comunes. 
+                            Identifica y evita estos errores para aprender más rápido.
+                        </p>
+                        <a href="blog-post-3.html" class="text-blue-600 font-semibold hover:text-blue-700 transition-colors">
+                            Leer más →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Article 4 -->
+                <article class="bg-white rounded-lg shadow-sm overflow-hidden hover:shadow-md transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=600&h=300&fit=crop" 
+                         alt="Pronunciación en inglés" 
+                         class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center text-sm text-gray-500 mb-3">
+                            <span>📅 Enero 8, 2025</span>
+                            <span class="mx-2">•</span>
+                            <span>⏱️ 7 min lectura</span>
+                            <span class="mx-2">•</span>
+                            <span class="bg-red-100 text-red-800 px-2 py-1 rounded-full text-xs">Conversación</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">
+                            <a href="blog-post-4.html" class="hover:text-blue-600 transition-colors">
+                                Pronunciación en Inglés: Dominando los Sonidos Comunes
+                            </a>
+                        </h3>
+                        <p class="text-gray-600 mb-4">
+                            La pronunciación es uno de los aspectos más desafiantes del inglés para hispanohablantes. 
+                            Te enseñamos los sonidos más importantes y cómo practicarlos.
+                        </p>
+                        <a href="blog-post-4.html" class="text-blue-600 font-semibold hover:text-blue-700 transition-colors">
+                            Leer más →
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup Section -->
+    <section class="py-16">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold text-gray-900 mb-4">Mantente Actualizado</h2>
+            <p class="text-xl text-gray-600 mb-8">Recibe los últimos consejos de inglés directamente en tu email</p>
+            <div class="bg-white rounded-lg shadow-lg p-8">
+                <h3 class="text-2xl font-bold text-gray-800 mb-4">Obtén Nuestra Guía Gratuita</h3>
+                <p class="text-gray-600 mb-6">Descarga "100 Frases Esenciales en Inglés para Viajar" + consejos semanales de aprendizaje.</p>
+                <div class="max-w-md mx-auto">
+                    <div class="flex">
+                        <input type="email" 
+                               placeholder="Ingresa tu email" 
+                               class="flex-1 px-4 py-3 border border-gray-300 rounded-l-lg focus:ring-2 focus:border-gray-400" style="focus:ring-color: #3b82f6;">
+                        <button class="cta-button px-6 py-3 rounded-r-lg font-semibold text-white">
+                            Obtener Guía Gratis
+                        </button>
+                    </div>
+                    <p class="text-sm text-gray-500 mt-3">Sin spam, cancela cuando quieras.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="bg-blue-600 py-16">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold text-white mb-4">¿Listo para Aprender Inglés?</h2>
+            <p class="text-xl text-blue-100 mb-8">Toma nuestra prueba gratuita de nivel y descubre qué curso es mejor para ti</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="placement-test.html" class="bg-white text-blue-600 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+                    Tomar Prueba Gratuita
+                </a>
+                <a href="index.html#contact" class="border border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition-colors">
+                    Reservar Clase
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-8 h-8 rounded-lg flex items-center justify-center bg-blue-600">
+                            <span class="text-white font-bold text-lg">SG</span>
+                        </div>
+                        <span class="text-white playful-brand">HELLO ENGLISH</span>
+                    </div>
+                    <p class="text-sm mb-4">Aprende inglés online con profesores nativos. Clases flexibles y efectivas para todos los niveles.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <span class="text-blue-400">📧</span>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <span class="text-blue-400">📱</span>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <span class="text-blue-400">💬</span>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Cursos</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="trial-class.html" class="hover:text-white transition-colors">Clase de Prueba</a></li>
+                        <li><a href="5-class-package.html" class="hover:text-white transition-colors">Paquete 5 Clases</a></li>
+                        <li><a href="10-class-package.html" class="hover:text-white transition-colors">Paquete 10 Clases</a></li>
+                        <li><a href="50-class-package.html" class="hover:text-white transition-colors">Paquete 50 Clases</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Recursos</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="blog.html" class="hover:text-white transition-colors">Blog</a></li>
+                        <li><a href="placement-test.html" class="hover:text-white transition-colors">Prueba de Nivel</a></li>
+                        <li><a href="teachers.html" class="hover:text-white transition-colors">Profesores</a></li>
+                        <li><a href="about.html" class="hover:text-white transition-colors">Acerca de Nosotros</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Legal</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="privacy-policy.html" class="hover:text-white transition-colors">Política de Privacidad</a></li>
+                        <li><a href="terms-conditions.html" class="hover:text-white transition-colors">Términos y Condiciones</a></li>
+                        <li><a href="cancellation-policy.html" class="hover:text-white transition-colors">Política de Cancelación</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center">
+                <p class="text-sm">Copyright &copy; 2025 Hello English. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Newsletter Popup -->
+    <div id="popup-overlay" class="popup-overlay" onclick="closeNewsletterPopup()"></div>
+    <div id="newsletter-popup" class="newsletter-popup">
+        <div class="p-6">
+            <div class="flex justify-between items-center mb-4">
+                <div class="flex items-center space-x-3">
+                    <div class="w-8 h-8 rounded-lg flex items-center justify-center bg-blue-600">
+                        <span class="text-white font-bold text-sm">SG</span>
+                    </div>
+                    <span class="text-lg playful-brand text-blue-600">HELLO ENGLISH</span>
+                </div>
+                <button onclick="closeNewsletterPopup()" class="text-gray-400 hover:text-gray-600">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+            <h3 class="text-xl font-bold text-gray-800 mb-3">¡Obtén tu Guía Gratuita de Inglés!</h3>
+            <p class="text-gray-600 mb-4">Descarga "100 Frases Esenciales en Inglés para Viajar" + consejos semanales de aprendizaje.</p>
+            <form id="newsletter-form" class="space-y-4">
+                <input type="email" id="newsletter-email" placeholder="Ingresa tu email" required 
+                       class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+                <button type="submit" class="cta-button w-full py-2 rounded-lg font-semibold text-white">
+                    Obtener Guía Gratis
+                </button>
+            </form>
+            <p class="text-xs text-gray-500 mt-3">Sin spam, cancela cuando quieras. Respetamos tu privacidad.</p>
+        </div>
+    </div>
+
+    <script>
+        // Mobile menu toggle
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Newsletter popup functions
+        function showNewsletterPopup() {
+            document.getElementById('popup-overlay').style.display = 'block';
+            document.getElementById('newsletter-popup').style.display = 'block';
+        }
+
+        function closeNewsletterPopup() {
+            document.getElementById('popup-overlay').style.display = 'none';
+            document.getElementById('newsletter-popup').style.display = 'none';
+        }
+
+        // Show popup after 3 seconds
+        setTimeout(showNewsletterPopup, 3000);
+
+        // Newsletter form submission
+        document.getElementById('newsletter-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const email = document.getElementById('newsletter-email').value;
+            
+            // Simple email collection - will be processed manually
+            const formData = {
+                email: email,
+                timestamp: new Date().toISOString(),
+                source: 'blog_newsletter'
+            };
+            
+            // For now, just show success message
+            // In production, you would send this to your backend
+            alert('¡Gracias por suscribirte! Te enviaremos la guía gratuita pronto.');
+            closeNewsletterPopup();
+        });
+    </script>
+</body>
+</html>
